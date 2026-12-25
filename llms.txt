@@ -1,0 +1,12 @@
+# Studio Milena Aparecida
+
+> Nail designer na Vila Jussara, em Carapicuíba/SP, com atendimento com hora marcada. Milena Aparecida faz alongamento em gel (amêndoa, bailarina, stiletto e quadrado), manutenção do alongamento a cada 15 a 20 dias, banho em gel, esmaltação em gel, manicure, pedicure e nail art decorada (francesinha, glitter, strass, desenho à mão). Diferencial de horário: segunda a sexta das 16h30 às 21h e sábado e domingo das 8h às 22h, para quem trabalha ou estuda durante o dia. Endereço: Rua Sertanópolis, 141, Vila Jussara, Carapicuíba/SP. Agendamento pelo WhatsApp (11) 97861-6611 ou pela DM do Instagram @studio.mihhaparecida. Valores são informados pelo WhatsApp, conforme formato, tamanho e decoração.
+
+## Páginas
+
+- [Início](https://studiomihaparecida.pages.dev/): apresentação, horários, serviços, fotos de trabalhos reais e perguntas frequentes.
+- [Serviços](https://studiomihaparecida.pages.dev/servicos.html): alongamento em gel, manutenção, banho em gel, esmaltação em gel, manicure e pedicure em Carapicuíba.
+- [Sobre](https://studiomihaparecida.pages.dev/sobre.html): quem é a Milena Aparecida e como ela trabalha.
+- [Contato](https://studiomihaparecida.pages.dev/contato.html): endereço, horários e formulário que monta a mensagem de agendamento no WhatsApp.
+- [Privacidade](https://studiomihaparecida.pages.dev/privacidade.html)
+- [Termos](https://studiomihaparecida.pages.dev/termos.html)
