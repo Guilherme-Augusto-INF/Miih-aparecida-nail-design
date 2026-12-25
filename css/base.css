@@ -152,15 +152,13 @@ html{scrollbar-width:thin;scrollbar-color:var(--pink-fundo-claro) var(--preto)}
 .hero-notas li{display:flex;align-items:center;gap:8px}
 .hero-notas svg{flex:none;color:var(--neon)}
 .hero-foto{position:relative;justify-self:center;width:min(430px,100%)}
+/* moldura dupla acompanhando o arco da foto, sem cruzar o conteúdo */
 .hero-foto-moldura{
-  border-radius:999px 999px 24px 24px;overflow:hidden;border:1px solid var(--linha-escura);
+  border-radius:999px 999px 24px 24px;overflow:hidden;border:2px solid var(--neon);
+  outline:1px solid rgba(255,79,163,.55);outline-offset:8px;
   aspect-ratio:880/1168;background:var(--grafite);
 }
 .hero-foto-moldura img{width:100%;height:100%;object-fit:cover}
-.hero-foto::before{
-  content:"";position:absolute;inset:-14px -14px auto auto;width:72%;height:72%;
-  border:2px solid var(--neon);border-radius:999px 999px 24px 24px;opacity:.65;pointer-events:none;
-}
 .hero-selo{
   position:absolute;left:-34px;bottom:36px;width:118px;height:118px;border-radius:50%;
   background:var(--preto);border:1px solid var(--neon);display:flex;align-items:center;justify-content:center;
@@ -265,12 +263,12 @@ html.anim-pendente [data-anim="reveal"].reveal-oculto{opacity:0;transform:transl
 /* sobre (teaser e página) */
 .sobre-grade{display:grid;grid-template-columns:.92fr 1.08fr;gap:56px;align-items:center}
 .sobre-foto{position:relative}
-.sobre-foto .moldura{border-radius:24px 999px 24px 24px;overflow:hidden;aspect-ratio:880/1174;background:var(--grafite)}
-.sobre-foto img{width:100%;height:100%;object-fit:cover}
-.sobre-foto::after{
-  content:"";position:absolute;inset:auto auto -14px -14px;width:60%;height:60%;
-  border:2px solid var(--neon);border-radius:24px 24px 24px 24px;opacity:.55;pointer-events:none;
+/* moldura dupla acompanhando o arco da foto, sem cruzar o conteúdo */
+.sobre-foto .moldura{
+  border-radius:24px 999px 24px 24px;overflow:hidden;aspect-ratio:880/1174;background:var(--grafite);
+  border:2px solid var(--neon);outline:1px solid rgba(255,79,163,.55);outline-offset:8px;
 }
+.sobre-foto img{width:100%;height:100%;object-fit:cover}
 .sobre-texto p{margin-top:16px;max-width:60ch}
 .secao:not(.secao-clara):not(.secao-nude) .sobre-texto p{color:#ead9e0}
 .assinatura{font-family:var(--fonte-script);font-size:2.7rem;color:var(--neon);line-height:1.15;margin-top:24px;display:block}
