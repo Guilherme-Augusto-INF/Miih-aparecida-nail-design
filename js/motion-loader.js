@@ -7,10 +7,10 @@
     if (feito) return;
     feito = true;
     var v = document.createElement("script");
-    v.src = "js/vendor-theatre.js";
+    v.src = "js/vendor-theatre.js?v=2";
     v.onload = function () {
       var m = document.createElement("script");
-      m.src = "js/motion.js";
+      m.src = "js/motion.js?v=2";
       document.body.appendChild(m);
     };
     v.onerror = function () {
